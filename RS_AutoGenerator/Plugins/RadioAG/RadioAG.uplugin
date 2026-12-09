@@ -1,0 +1,35 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "R.A.G",
+	"Description": "Radio Auto-Generator (RAG): Create and customize unlimited radio stations, manage song libraries, automatically update station datatables, and generate MetaSounds featuring realistic radio tuning, static, and station transitions.",
+	"Category": "Audio",
+	"CreatedBy": "Sarah Reen",
+	"CreatedByURL": "https://github.com/TofuKiller9000",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "RadioAG",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "RadioAGEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "Metasound",
+			"Enabled": true
+		}
+	]
+}
