@@ -1,0 +1,11 @@
+{
+    "displayName": "Russian Station",
+    "type": "AM",
+    "songs": [
+        "/RadioAG/Sounds/Music/A_RussianSong_01.A_RussianSong_01",
+        "/RadioAG/Sounds/Music/A_RussianSong_02.A_RussianSong_02",
+        "/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_03.A_OldRadio_Adv_03"
+    ],
+    "frequency": 105.4,
+    "accessRange": 1.5
+}

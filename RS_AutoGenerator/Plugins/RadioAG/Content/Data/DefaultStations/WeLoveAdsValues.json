@@ -1,0 +1,16 @@
+{
+    "displayName": "We Love Ads",
+    "type": "AM",
+    "songs": [
+        "/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_01.A_OldRadio_Adv_01",
+        "/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_02.A_OldRadio_Adv_02",
+        "/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_03.A_OldRadio_Adv_03",
+	"/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_04.A_OldRadio_Adv_04",
+	"/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_05.A_OldRadio_Adv_05",
+	"/RadioAG/Sounds/Advertisements/A_OldRadio_Adv_06.A_OldRadio_Adv_06",
+	"/RadioAG/Sounds/Advertisements/OldRadio_Adv--1957_Chevrolet.OldRadio_Adv--1957_Chevrolet",
+	"/RadioAG/Sounds/Advertisements/OldRadio_Adv--Adam_Hats.OldRadio_Adv--Adam_Hats",
+    ],
+    "frequency": 750.0,
+    "accessRange": 5.0
+}

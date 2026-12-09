@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "MetasoundRadioGenerator",
+	"Description": "Metasound Radio Auto-generator. Create your own unique radio, playing a variety of songs and stations from an easy to use window editor. ",
+	"Category": "Other",
+	"CreatedBy": "Sarah Reen",
+	"CreatedByURL": "https://github.com/TofuKiller9000",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false
+}

@@ -1,0 +1,16 @@
+{
+    "displayName": "Sound Effects Central",
+    "type": "AM",
+    "songs": [
+        "/Engine/VREditor/Sounds/UI/Camera_Shutter.Camera_Shutter",
+        "/Engine/EditorSounds/Notifications/CompileFailed.CompileFailed",
+        "/Engine/EditorSounds/Notifications/CompileSuccess.CompileSuccess",
+	"/Engine/VREditor/Sounds/UI/Foliage_Placed.Foliage_Placed",
+	"/Engine/EditorSounds/GamePreview/EjectFromPlayer.EjectFromPlayer",
+	"/Engine/EditorSounds/GamePreview/EndSimulate.EndSimulate",
+	"/Engine/VREditor/Sounds/UI/Teleport_Mode_Entered.Teleport_Mode_Entered",
+	"/Engine/EditorSounds/GamePreview/StartPlayInEditor.StartPlayInEditor"
+    ],
+    "frequency": 1545.0,
+    "accessRange": 5.0
+}
