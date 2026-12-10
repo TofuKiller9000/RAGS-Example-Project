@@ -1,6 +1,6 @@
 # RAGS – Example Project
 
-[![Project Video Showcase]](RAGS_ExampleProject.mp4)
+[**Click here to see video showcase**](https://drive.google.com/file/d/1Oh4lAF8MV1_ACEKlm33atuHeUCag-T5I/view?usp=sharing)
 
 ## What Is It?
 
