@@ -12,7 +12,7 @@ The project demonstrates how MetaSounds generated through RAGS can be integrated
 
 The example includes a simple environment and user interface that allows players to interact with an in-game radio, tune between different stations, and control various radio settings.
 
-This project includes public domain audio files, and the free Unfinished Building Quixel Megascans from the Unreal Engine Fab storefront. 
+This project includes public domain audio files, and the free [**Unfinished Building Quixel Megascans**](https://quixel.com/megascans/collections?category=environment&category=urban&category=unfinished-building&assetId=bow4kIQj) from the Unreal Engine Fab storefront. 
 
 For the RAGS plugin and its installation instructions, visit the main repository:
 
