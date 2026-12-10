@@ -1,5 +1,7 @@
 # RAGS – Example Project
 
+![Example](https://github.com/TofuKiller9000/RAGS-Example-Project/blob/main/ExampleProjectGif.gif)
+
 [**Click here to see video showcase**](https://drive.google.com/file/d/1Oh4lAF8MV1_ACEKlm33atuHeUCag-T5I/view?usp=sharing)
 
 ## What Is It?
