@@ -1,2 +1,26 @@
-# RAGS-Example-Project
-An example project using RAGS that includes a simple scene with an interactable radio
+# RAGS – Example Project
+
+[![Project Video Showcase]](RAGS_ExampleProject.mp4)
+
+## What Is It?
+
+This repository contains a simple example project showcasing the functionality of **RAGS (Radio Auto-Generated System)** for Unreal Engine 5.6.
+
+The project demonstrates how MetaSounds generated through RAGS can be integrated to create an interactive, functional radio system.
+
+The example includes a simple environment and user interface that allows players to interact with an in-game radio, tune between different stations, and control various radio settings.
+
+This project includes public domain audio files, and the free Unfinished Building Quixel Megascans from the Unreal Engine Fab storefront. 
+
+For the RAGS plugin and its installation instructions, visit the main repository:
+
+[**RAGS – Radio Auto-Generated System**](https://github.com/TofuKiller9000/RAGS)
+
+---
+
+### Requirements
+
+- Unreal Engine 5.6
+- RAGS (Radio Auto-Generated System)
+
+---
